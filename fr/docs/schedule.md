@@ -52,4 +52,4 @@ En guise de service à la communauté, les événements de MonBUG ainsi que d'au
 
     Conférencier principal: Dre. Julie Hussin
 
-    Conférencier étudiant: Nazli Koçatug
+    Conférencier étudiant: Nazli Kocatug

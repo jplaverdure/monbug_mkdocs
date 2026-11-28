@@ -52,4 +52,4 @@ As a service to the community, local MonBUG and other bioinformatics events are 
 
     Featured Speaker: Dr. Julie Hussin
 
-    Trainee Speaker: Sayeh Kazem
+    Trainee Speaker: Nazli Koçatug

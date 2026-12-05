@@ -1,8 +1,15 @@
 # Contact
 
-## **Devenez conférencier**
-Si vous êtes intéressé à donner une **courte présentation** à l'un de nos évènements, veuillez remplir ce formulaire:  
-[**Je souhaite présenter à MonBUG**](https://forms.gle/i19Qtyvg9Hyphy7C6 "Je souhaite présenter à MonBUG")
+## Vous aimeriez donner une présentation à MonBUG?
+
+1. Personnes en formation (étudiantes et étudiants, stagiaires postdoctoraux):    
+Si vous souhaitez donner une **courte présentation de 12 minutes** lors de l'un de nos événements, veuillez remplir ce formulaire:  
+[**Je souhaite donner une courte présentation à MonBUG**](https://forms.gle/i19Qtyvg9Hyphy7C6 "Je souhaite présenter à MonBUG")
+
+2. Responsables d'équipes de recherche et membres du corps professoral:    
+Si vous souhaitez donner une **présentation de 40 minutes** lors de l'un de nos événements, écrivez-nous à:  
+[**info [at] monbug.ca**](mailto:info@monbug.ca "info [at] monbug.ca")
+
 
 ## **Courriels**
 

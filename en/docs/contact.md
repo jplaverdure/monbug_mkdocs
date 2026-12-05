@@ -1,8 +1,13 @@
 # Contact
 
-## **Become a speaker**
-If you are interested in giving a **short talk** at one of our events, please fill out this form:  
+## Interested in presenting at MonBUG?
+1. Trainees (Students/PDFs):  
+If you are interested in giving a **short talk** (12 minutes) at one of our events, please fill out this form:   
 [**I would like to give a short talk at MonBUG**](https://forms.gle/i19Qtyvg9Hyphy7C6 "I would like to give a talk  at MonBUG")
+
+2. Group leaders/Faculty members:  
+If you are interested in giving a 40 minute presentation at one of our events, please contact us here:  
+[**info [at] monbug.ca**](mailto:info@monbug.ca "info [at] monbug.ca")
 
 ## **Email**
 

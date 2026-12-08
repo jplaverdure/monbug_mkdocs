@@ -34,3 +34,10 @@ html:root[data-md-color-media="(prefers-color-scheme: dark)"] .md-header__option
 }
 .vb-footer__credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
 .vb-footer__credit a:hover, .vb-footer__credit a:focus-visible { opacity: .8; }
+
+/* Canadian Bioinformatics Hub logo (sponsors page): a bit larger than the
+   default gallery size. */
+.md-typeset .image-gallery img[src*="CBH-Logo-"] {
+  max-height: 5rem;
+  max-width: min(20rem, 100%);
+}

@@ -41,3 +41,9 @@ html:root[data-md-color-media="(prefers-color-scheme: dark)"] .md-header__option
   max-height: 5rem;
   max-width: min(20rem, 100%);
 }
+
+/* Logos supplied in a colour and an all-white version (e.g. IRCM): show the
+   colour one in light mode and the white one, unfiltered, in dark mode. */
+body:not([data-md-color-scheme="slate"]) .md-typeset .image-gallery img.only-dark,
+body[data-md-color-scheme="slate"] .md-typeset .image-gallery img.only-light { display: none; }
+[data-md-color-scheme="slate"] .md-typeset .image-gallery img.only-dark { filter: none; }

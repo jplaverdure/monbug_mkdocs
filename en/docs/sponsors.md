@@ -14,6 +14,8 @@ MonBUG is an Affiliate Partner of the Canadian Bioinformatics Hub
 /// html | div[class="image-gallery"]
 
 - [![Canadian Bioinformatics Hub](assets/images/sponsors_affiliations/CBH-Logo-EN-Red.png)](https://bioinformatics.ca/ )
+- [![BIRD - Bioinformatics, Research & Data](assets/images/sponsors_affiliations/bird.logo.png)](https://bird-bioinfo.ca)
+- [![Genome Québec](assets/images/sponsors_affiliations/genomequebec.logo.png)](https://genomequebec.com)
 
 ///
 

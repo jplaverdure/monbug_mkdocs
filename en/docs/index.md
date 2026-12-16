@@ -10,6 +10,6 @@ social:
 ## MonBUG Monthly Event
 
 {%
-   include-markdown "./archive/2026/2026-12-09.md"
-   start="# December - Julie Hussin"
+   include-markdown "./archive/2027/2027-01-13.md"
+   start="# January - Assya Trofimov"
 %}

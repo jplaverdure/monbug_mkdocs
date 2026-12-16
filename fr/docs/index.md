@@ -10,6 +10,6 @@ social:
 ## Prochain événement
 
 {%
-   include-markdown "./archive/2026/2026-12-09.md"
-   start="# Décembre - Julie Hussin"
+   include-markdown "./archive/2027/2027-01-13.md"
+   start="# Janvier - Assya Trofimov"
 %}

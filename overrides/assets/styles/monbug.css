@@ -47,3 +47,26 @@ html:root[data-md-color-media="(prefers-color-scheme: dark)"] .md-header__option
 body:not([data-md-color-scheme="slate"]) .md-typeset .image-gallery img.only-dark,
 body[data-md-color-scheme="slate"] .md-typeset .image-gallery img.only-light { display: none; }
 [data-md-color-scheme="slate"] .md-typeset .image-gallery img.only-dark { filter: none; }
+
+/* Event pages: the three time slots (student talk, main talk, networking).
+   Each slot is a .vb-slot holding one paragraph per line. Stacked on small
+   screens; side by side on larger ones, where subgrid rows keep each label
+   (Speaker, Affiliation, Title...) level across the two talk columns. */
+.md-typeset .vb-schedule { display: grid; gap: 0 1.6rem; }
+.md-typeset .vb-slot { margin: .6em 0; }
+.md-typeset .vb-slot > p { margin: 0; }
+@media (min-width: 60em) {
+  .md-typeset .vb-schedule { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 8rem; }
+  .md-typeset .vb-slot {
+    display: grid;
+    grid-row: span 6;          /* heading + 5 fields */
+    grid-template-rows: subgrid;
+    align-content: start;
+  }
+  /* The networking slot keeps its own line flow so its wrapped heading
+     doesn't push the talk columns' rows apart. */
+  .md-typeset .vb-slot:last-child { display: block; }
+  /* ...and puts its time on its own line, without the dash. */
+  .md-typeset .vb-slot:last-child .vb-dash { display: none; }
+  .md-typeset .vb-slot:last-child > p:first-child strong { display: block; }
+}

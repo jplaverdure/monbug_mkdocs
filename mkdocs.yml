@@ -1,6 +1,11 @@
 site_name: MonBUG
 site_dir: dist
 
+# Adds ?v=<hash> to our own CSS/JS links so browsers fetch them again after a change.
+# Path is relative to en/ or fr/, where the build runs.
+hooks:
+  - ../hooks/cache_bust.py
+
 plugins:
   - include-markdown
   - awesome-nav

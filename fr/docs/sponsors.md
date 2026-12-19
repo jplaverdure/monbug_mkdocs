@@ -15,6 +15,7 @@ MonBUG est un Partenaire affilié du Hub Canadien de Bio-Informatique
 
 - [![Hub Canadien de Bio-Informatique](assets/images/sponsors_affiliations/CBH-Logo-FR-Red.png)](https://bioinformatics.ca/ )
 - [![BIRD - Bioinformatique, Recherche & Données](assets/images/sponsors_affiliations/bird.logo.png)](https://bird-bioinfo.ca)
+- [![IRCM - Institut de recherches cliniques de Montréal](assets/images/sponsors_affiliations/ircm.logo.fr.png){.only-light}![IRCM - Institut de recherches cliniques de Montréal](assets/images/sponsors_affiliations/ircm.logo.fr.white.png){.only-dark}](https://www.ircm.qc.ca/)
 - [![Genome Québec](assets/images/sponsors_affiliations/genomequebec.logo.png)](https://genomequebec.com)
 
 ///
